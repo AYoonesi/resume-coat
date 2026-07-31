@@ -4,7 +4,7 @@ from pathlib import Path
 from weasyprint import HTML
 
 base_dir = Path(__file__).parent
-html_file = base_dir / "sample.html"
+html_file = base_dir / "data.html"
 output_path = base_dir / "Alireza_Yoonesi_Resume.pdf"
 
 # Read file contents as string
