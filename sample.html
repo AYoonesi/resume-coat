@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+    @page { 
+        size: A4; 
+        margin: 12mm 15mm; 
+        background-color: #ffffff; 
+    }
+    *, *::before, *::after { 
+        box-sizing: border-box; 
+    }
+    body { 
+        margin: 0; 
+        padding: 0; 
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
+        color: #333; 
+        line-height: 1.4; 
+    }
+    .resume-table { 
+        display: table; 
+        width: 100%; 
+        table-layout: fixed; 
+    }
+    .col-left { 
+        display: table-cell; 
+        width: 32%; 
+        padding-right: 20px; 
+        vertical-align: top; 
+        border-right: 2px solid #ecf0f1; 
+    }
+    .col-right { 
+        display: table-cell; 
+        width: 68%; 
+        padding-left: 25px; 
+        vertical-align: top; 
+    }
+    h1 { 
+        font-size: 24pt; 
+        margin: 0 0 5px 0; 
+        color: #2c3e50; 
+        text-transform: uppercase; 
+        letter-spacing: 1px; 
+        line-height: 1.1;
+    }
+    h2 { 
+        font-size: 12pt; 
+        margin: 0 0 25px 0; 
+        color: #7f8c8d; 
+        font-weight: normal; 
+    }
+    h3 { 
+        font-size: 11pt; 
+        margin: 25px 0 10px 0; 
+        color: #2c3e50; 
+        text-transform: uppercase; 
+        border-bottom: 2px solid #3498db; 
+        padding-bottom: 4px; 
+        font-weight: bold;
+    }
+    .col-left h3 {
+        margin-top: 20px;
+    }
+    .contact-item { 
+        margin-bottom: 10px; 
+        font-size: 9pt; 
+        word-wrap: break-word; 
+    }
+    .contact-item strong { 
+        display: block; 
+        color: #2c3e50; 
+        text-transform: uppercase;
+        font-size: 8pt;
+        margin-bottom: 2px;
+    }
+    .contact-item a {
+        color: #3498db;
+        text-decoration: none;
+    }
+    .section-item { 
+        margin-bottom: 16px; 
+        page-break-inside: avoid;
+    }
+    .item-header {
+        display: table;
+        width: 100%;
+        margin-bottom: 4px;
+    }
+    .item-title { 
+        display: table-cell;
+        font-weight: bold; 
+        font-size: 11pt; 
+        color: #2c3e50; 
+        text-align: left;
+    }
+    .item-date {
+        display: table-cell;
+        font-size: 9.5pt;
+        color: #7f8c8d;
+        text-align: right;
+    }
+    .item-subtitle { 
+        font-style: italic; 
+        font-size: 10pt; 
+        color: #34495e; 
+        margin-bottom: 6px; 
+    }
+    .item-desc { 
+        font-size: 9.5pt; 
+        color: #555; 
+        margin: 0; 
+    }
+    .avatar { 
+        width: 110px; 
+        height: 110px; 
+        border-radius: 55px; 
+        background-color: #3498db; 
+        color: white; 
+        text-align: center; 
+        line-height: 110px; 
+        font-size: 36pt; 
+        margin-bottom: 25px; 
+        font-weight: bold; 
+        letter-spacing: 2px;
+    }
+    ul { 
+        margin: 5px 0 0 0; 
+        padding-left: 15px; 
+        font-size: 9.5pt; 
+        color: #444;
+    }
+    li { 
+        margin-bottom: 4px; 
+    }
+    .skill-tag {
+        display: block;
+        background-color: #f7f9fc;
+        border: 1px solid #ecf0f1;
+        padding: 4px 8px;
+        margin-bottom: 6px;
+        font-size: 8.5pt;
+        color: #2c3e50;
+        border-radius: 3px;
+    }
+</style>
+</head>
+<body>
+    <div class="resume-table">
+        <!-- LEFT COLUMN -->
+        <div class="col-left">
+            <div class="avatar">
+                <!-- <img src=""/> -->
+                <img src="new-me4.png" style="width: 109px; height: 109px; max-width: 109px; object-fit: cover;"/>
+            </div>
+            
+            <h3>Contact</h3>
+            <div class="contact-item">
+                <strong>Location</strong>
+                Shiraz, Iran
+            </div>
+            <div class="contact-item">
+                <strong>Email</strong>
+                alireza.yoonesi78@gmail.com <br/>
+                me@ayoonesi.ir
+            </div>
+            <div class="contact-item">
+                <strong>LinkedIn</strong>
+                <a href="https://linkedin.com/in/ayoonesi">linkedin.com/in/ayoonesi</a>
+            </div>
+            <div class="contact-item">
+                <strong>GitHub</strong>
+                <a href="https://github.com/ayoonesi">github.com/ayoonesi</a>
+            </div>
+            <div class="contact-item">
+                <strong>Websites & Blogs</strong>
+                ––
+                In English: <br/>
+                <a href="https://en.ayoonesi.ir">en.ayoonesi.ir</a><br>
+                <a href="https://ayoonesi.blogspot.com">ayoonesi.blogspot.com</a><br/>
+                ––
+                In Persian: <br/>
+                <a href="https://fa.ayoonesi.ir">fa.ayoonesi.ir</a><br>
+                <a href="ayoonesii.blogspot.com">ayoonesii.blogspot.com</a>
+            </div>
+
+            <h3>Core Skills</h3>
+            <span class="skill-tag">Private Law & Law of Obligations</span>
+            <span class="skill-tag">International Trade & ADR</span>
+            <span class="skill-tag">Python (Django, Flask, FastAPI)</span>
+            <span class="skill-tag">Legal Tech & Artificial Intelligence</span>
+            <span class="skill-tag">Academic Research & Translation</span>
+            <span class="skill-tag">Critical & Analytical Thinking</span>
+
+            <h3>Selected Certifications</h3>
+            <div class="contact-item">
+                <strong>Yale</strong>
+                Financial Markets (with Honors) –– Prof. Robert J. Shiller
+                American Contracts Law –– Prof. Ian Ayres
+            </div>
+            <div class="contact-item">
+                <strong>Int'l Trade Law</strong>
+                    Introduction to the United Nations Commission on International Trade Law (UNCITRAL) <br/>
+                    UNCITRAL International Commercial Arbitration <br/>
+                    UNCITRAL Mediation Framework <br/>
+                    UNCITRAL Texts on Public Procurement and Public-Private Partnerships (PPPs) <br/>
+                    Objectives, Rules and Operation of the GPA 2012 (GPA 2012 Course Series – Course 1) <br/>
+                    WTO in 10'
+            </div>
+            <div class="contact-item">
+                <strong>WIPO & IP Law</strong>
+                Introduction to the Patent Cooperation Treaty (Edition: July 2024) <br/>
+                Introduction to the Patent Cooperation Treaty (Legacy) <br/>
+                Using Patent Information (e-Tutorial on Using Patent Information) <br/>
+                Primer on Intellectual Property (DL-001)
+            </div>
+            <div class="contact-item">
+                <strong>ITC (ITC SME Trade Academy / International Trade Centre)</strong>
+                Introduction to Cross-border Contracts <br/>
+                Advocacy and Trade Policy Reform <br/>
+                Client Management for TISIs <br/>
+                Introduction to E-commerce
+            </div>
+            <div class="contact-item">
+                <strong>Doctrinal Legal Studies</strong>
+                An Introductory Study of German Law and Legal Texts – University of Tehran <br/>
+                British Company Law in Context – The Open University <br/>
+                Comprehensive Legal Consultant Training: Contract Drafting Workshop – Dadbanan Institute <br/>
+                National School of Elections – Guardian Council & Shiraz University <br/>
+                Introduction to International Humanitarian Law (IHL) – ICRC & Humanitarian Leadership Academy
+            </div>
+            <div class="contact-item">
+                <strong>Finance, Investment & Macroeconomics</strong>
+                Introduction to Corporate Finance – Columbia University <br/>
+                International Trade – Marginal Revolution University & George Mason University <br/>
+                Economic History of the Soviet Union – Marginal Revolution University <br/>
+            </div>
+            <div class="contact-item">
+                <strong>Others</strong>
+                There are a bunch, since mentioned just above, yours truly, indeed, am a <i>student for life</i>. Yet this document lacks the depth needed. So, you could view the rest <a href="https://www.linkedin.com/in/ayoonesi/details/certifications/">here</a> & <a href="https://cert.ayoonesi.ir/">here</a>. <br/>
+                They are about: <br/>
+                Sustainable Finance, Policy & Governance <br/>
+                Data Science, Analytics & Programming <br/>
+                Artificial Intelligence & Machine Learning
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="col-right">
+            <h1>Alireza Yoonesi</h1>
+            <h2>Law Student, Tech-Forward Legal Researcher & Rookie <i>Kantian</i></h2>
+            
+            <div class="item-desc" style="margin-bottom: 25px;">
+                A multidimensional legal professional specializing in Private Law, 
+                International Trade, and Alternative Dispute Resolution (ADR), 
+                with a foundational background in Electrical Engineering and software 
+                development. Passionate about exploring the intersection of law, emerging 
+                technology, and international markets. And of course <i>Philosophy</i> (German Idealism).
+            </div>
+
+            <h3>Experience</h3>
+            <div class="section-item">
+                <div class="item-header">
+                    <div class="item-title">Chartered Institute of Arbitrators (CIArb)</div>
+                    <div class="item-date">Aug 2024 &ndash; Present</div>
+                </div>
+                <div class="item-subtitle">Student Member</div>
+                <div class="item-desc"><b>Mostly just reading their publications.</b> I was mostly interested in <i>The Resolver.</i> <br/>Engaged with a leading global professional body dedicated to advancing the highest standards in effective international dispute resolution.</div>
+            </div>
+
+            <div class="section-item">
+                <div class="item-header">
+                    <div class="item-title">Django Software Foundation</div>
+                    <div class="item-date">May 2021 &ndash; Present</div>
+                </div>
+                <div class="item-subtitle">Python Developer</div>
+                <div class="item-desc">Develop and maintain backend systems utilizing Django, Flask, and FastAPI architectures, bringing robust logic and structural thinking to complex technical challenges.</div>
+            </div>
+
+            <div class="section-item">
+                <div class="item-header">
+                    <div class="item-title">Shiraz University</div>
+                    <div class="item-date">Jan 2021 &ndash; May 2021</div>
+                </div>
+                <div class="item-subtitle">Undergraduate Teaching Assistant (C++ Programming)</div>
+                <div class="item-desc">Instructed undergraduate students on complex programming logic, managed assignment grading, and facilitated interactive problem-solving sessions.</div>
+            </div>
+
+            <h3>Education</h3>
+            <div class="section-item">
+                <div class="item-header">
+                    <div class="item-title">Shiraz Branch, Islamic Azad University</div>
+                    <div class="item-date">2022 &ndash; 2026</div>
+                </div>
+                <div class="item-subtitle">Focus: Law of Obligations / Private Law</div>
+                <div class="item-desc">Currently dedicating rigorous, full-time study toward the upcoming LL.M. entrance exam.</div>
+                <div class="item-desc">Finished all the books on <i>Civil Code</i> by Prof Katouzian (between 15 to 20 books, not so easy), Prof Shahidi (5 books on law of obligations) & some of Prof Jafari Langroudi. Prof Jafari was the hardest, I don't suggest.</div>
+            </div>
+
+            <div class="section-item">
+                <div class="item-header">
+                    <div class="item-title">Shiraz University</div>
+                    <div class="item-date">2019 &ndash; 2021</div>
+                </div>
+                <div class="item-subtitle">Bachelor's degree (did not finish), Electrical, Electronics and Communications Engineering (ranked aroud 500 in konkur).</div>
+            </div>
+
+            <h3>Projects & Outside Interests</h3>
+            <div class="section-item">
+                <div class="item-title" style="margin-bottom: 4px;">Philosophical & Academic Research</div>
+                <div class="item-desc">
+                    <ul>
+                        <li><strong>German Idealism (2026 Goal):</strong> Dedicated the year 2026 to a deep, structural analysis and comprehensive reading of the works of Kant and Hegel.</li>
+                        <li><strong>Active Blogging & Analysis:</strong> Publish cross-disciplinary thought pieces, including conceptual breakdowns of Usul al-Fiqh and Jungian analyses of historical texts such as Beihaghi's history.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-item">
+                <div class="item-title" style="margin-bottom: 4px;">Academic Translation & Modern Tooling</div>
+                <div class="item-desc">
+                    <ul>
+                        <li>Translate dense academic and legal texts into English, utilizing advanced LLMs (like Gemini) to refine translation workflows and ensure precise linguistic fidelity.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="section-item">
+                <div class="item-title" style="margin-bottom: 4px;">Agriculture & Sustainability</div>
+                <div class="item-desc">
+                    <ul>
+                        <li>Actively engage in farming and hands-on agriculture, maintaining a grounding connection to nature and sustainable practices as a counterbalance to digital and legal pursuits. Though might not look original, I shall insist that IT IS.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-item">
+                <div class="item-title" style="margin-bottom: 4px;">Software Engineering, Automation and all the non-Related</div>
+                <div class="item-desc">
+                    <ul>
+                        <li>Maintain active open-source repositories developing Python-based utilities, including Telegram bots, custom web scrapers to bypass paywalls, and self-hosted web infrastructure (Hugo, Nginx).</li>
+                        <li>Macroeconomics & Public Choice: Write analytical essays exploring Austrian economics, the time-preference theory of interest rates, the mechanics of constitutional political economy, and the sociopolitical impacts of housing financialization.</li>
+                        <li>Deeply engaged with both classical literature (Hafez, Dante, Seneca) and the realist cinema of directors like Lars von Trier and Krzysztof Kieślowski.</li>
+                        <li>Other than reading quite a lot, sometimes I write a lot as well. In many genres. If interested, my <i>blogs</i> are good-to-go.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-item">
+                <div class="item-title" style="margin-bottom: 4px;">Fidibo</div>
+                <div class="item-desc">
+                    <ul>
+                        <li><b>NOTE:</b> The number of books tagged as READ (around 700) cannot be true. It is either a bug or just the number of books I've opened in tendem. Yet the 870 days streak is something I am proud of.</li>
+                        <center><br/><img src="share_798588.png" style="max-width: 350px;"/></center>
+                    </ul>
+                </div>
+            </div>
+
+
+
+        </div>
+    </div>
+</body>
+</html>
