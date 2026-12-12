@@ -8,4 +8,4 @@ That's some sort of legal internship that I'm not actually familiar with but a d
 
 ### Endgame
 
-I was rejected—though no one had the basic courtesy to tell me. Given that I live in Shiraz rather than Tehran, the outcome was predictable enough; still, a formal rejection letter would have seemed more *legal*.
+I was rejected—though no one had the basic courtesy to tell me why. Given that I live in Shiraz rather than Tehran, the outcome was predictable enough; still, a formal rejection letter would have seemed more *legal*.
